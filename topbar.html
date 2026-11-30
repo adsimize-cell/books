@@ -1,0 +1,24 @@
+<!-- IPF : barre du haut, nouveau livre 2026 (Paramètres > SEO > Code d'en-tête). -->
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+#ipf-bfbar{position:fixed;top:0;left:0;right:0;z-index:99999;height:44px;display:flex;align-items:center;justify-content:center;gap:14px;padding:0 12px;background:#000;border-bottom:1px solid #c9a45c;font-family:'Jost',sans-serif;font-size:15px;color:#fff!important;text-decoration:none!important;box-sizing:border-box}
+#ipf-bfbar .t{background:#fff;color:#000;font-weight:600;letter-spacing:.14em;font-size:12px;padding:3px 9px;border-radius:3px;white-space:nowrap}
+#ipf-bfbar .m{color:#fff;font-weight:500;white-space:nowrap}
+#ipf-bfbar .c{background:#e8cf96;color:#000;padding:5px 14px;border-radius:999px;font-size:14px;white-space:nowrap}
+#ipf-bfbar .s{display:none}
+body.ipf-bf{margin-top:44px!important}
+body.ipf-bf #menu-wrap,body.ipf-bf #lang_links{margin-top:44px!important}
+@media (max-width:760px){body.ipf-bf #lang_links{display:none!important}#ipf-bfbar{position:relative!important}body.ipf-bf{margin-top:0!important}body.ipf-bf #menu-wrap{margin-top:0!important}}
+@media (max-width:600px){#ipf-bfbar{gap:8px;font-size:13px}#ipf-bfbar .l{display:none}#ipf-bfbar .s{display:inline}#ipf-bfbar .c{font-size:12px;padding:4px 10px}}
+</style>
+<script>
+(function(){
+  function go(){
+    if(document.getElementById('ipf-books')||document.getElementById('ipf-bfbar'))return;
+    var a=document.createElement('a');a.id='ipf-bfbar';a.href='/books.html';
+    a.innerHTML='<span class="t">NEW 2026</span><span class="m"><span class="l">Discover The Sacred Heritage of Perfume by Creezy Courtoy</span><span class="s">The new book by Creezy Courtoy</span></span><span class="c">Discover &rarr;</span>';
+    document.body.insertBefore(a,document.body.firstChild);document.body.classList.add('ipf-bf');
+  }
+  if(document.body)go();else document.addEventListener('DOMContentLoaded',go);
+})();
+</script>
